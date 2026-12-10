@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="avatar-title">
+  <title id="avatar-title">Minimalist developer workspace emblem</title>
+  <rect width="240" height="240" rx="24" fill="#1e293b" />
+  <rect x="28" y="36" width="184" height="128" rx="12" fill="#faf7f2" />
+  <circle cx="50" cy="54" r="5" fill="#b44324" />
+  <circle cx="66" cy="54" r="5" fill="#1e293b" opacity="0.35" />
+  <circle cx="82" cy="54" r="5" fill="#1e293b" opacity="0.2" />
+  <path d="M84 96 L64 112 L84 128" fill="none" stroke="#1e293b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M156 96 L176 112 L156 128" fill="none" stroke="#1e293b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="132" y1="88" x2="108" y2="136" stroke="#b44324" stroke-width="8" stroke-linecap="round" />
+  <rect x="76" y="182" width="88" height="12" rx="6" fill="#b44324" />
+</svg>
